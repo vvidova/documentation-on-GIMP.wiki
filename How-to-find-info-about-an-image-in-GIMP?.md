@@ -16,8 +16,10 @@ In order to follow the steps outlines below, you must first:
 
 2.  Click on "Image Properties" 
 
+![Image Properties](https://github.com/vvidova/documentation-on-GIMP/blob/main/GimpImageProperties.png)
 ## Result
 As a result after following the steps you will be able to see information about the image size, resolution, mode and much more.
+![](https://github.com/vvidova/documentation-on-GIMP/blob/main/GimpImageInfo.PNG)
 ## Example
 In this section example on performing the steps to achieve the expected result.
 1. Open GIMP
