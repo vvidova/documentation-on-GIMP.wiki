@@ -9,7 +9,7 @@ The contact person of the technical documentation project is Vanina Vidova.
 |Topic Title | Description | Responsible Person | Status|  Link |
 | --| ---| --- | -- | -- |
 |What is GIMP?| This page will explain what GIMP is and what it can be used for. | Vanina Vidova | finished | [What is GIMP?](https://github.com/vvidova/documentation-on-GIMP/wiki/What-is-GIMP%3F)
-|How to find info about an image in GIMP? | This page will guide the user through finding info about an image in GIMP. | Vanina Vidova | not started 
+|How to find info about an image in GIMP? | This page will guide the user through finding info about an image in GIMP. | Vanina Vidova | finished | [How to find info about an image in GIMP?](https://github.com/vvidova/documentation-on-GIMP/wiki/How-to-find-info-about-an-image-in-GIMP%3F) 
 |How to change the size of an image for the screen in GIMP? | This page will guide the user through changing the size of an image for the screen in GIMP. | Vanina Vidova | not started|
 |How to flip an image in GIMP? | This page will guide you through flipping an image in GIMP. | Vanina Vidova | not started |
 |How to export a file in GIMP? | This page will guide you through exporting a file in GIMP. | Vanina Vidova | not started |
