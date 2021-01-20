@@ -1,0 +1,17 @@
+This is my plan for software documentation on GIMP.
+
+I am going to write an end-user guide on using the GNU Image Manipulation Program. 
+
+The due date for this guide is January 25, 2021
+
+The contact person of the technical documentation project is Vanina Vidova.
+
+|Topic Title | Description | Responsible Person | Status|  Link |
+| --| ---| --- | -- | -- |
+|What is GIMP?| This page will explain what GIMP is and what it can be used for. | Vanina Vidova | not started | 
+|How to find info about an image in GIMP? | This page will guide the user through finding info about an image in GIMP. | Vanina Vidova | not started 
+|How to change the size of an image for the screen in GIMP? | This page will guide the user through changing the size of an image for the screen in GIMP. | Vanina Vidova | not started|
+|How to flip an image in GIMP? | This page will guide you through flipping an image in GIMP. | Vanina Vidova | not started |
+|How to export a file in GIMP? | This page will guide you through exporting a file in GIMP. | Vanina Vidova | not started |
+|Shortcuts in GIMP | This page will list the most used shortcuts for GIMP. | Vanina Vidova | not started |
+
