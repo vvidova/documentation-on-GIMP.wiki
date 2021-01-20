@@ -13,5 +13,5 @@ The contact person of the technical documentation project is Vanina Vidova.
 |How to scale an image in GIMP? | This page will guide the user through scaling an image in GIMP. | Vanina Vidova | finished| [How to scale an image in GIMP?](https://github.com/vvidova/documentation-on-GIMP/wiki/How-to-scale-an-image-in-GIMP%3F) |
 |How to flip an image in GIMP? | This page will guide you through flipping an image in GIMP. | Vanina Vidova | not started |
 |How to create a file with a transparent background in GIMP? | This page will guide you through creating a file with a transparent background in GIMP. | Vanina Vidova | finished | [How to create a file with a transparent background in GIMP?](https://github.com/vvidova/documentation-on-GIMP/wiki/How-to-create-a-file-with-a-transparent-background-in-GIMP%3F)|
-|Shortcuts in GIMP | This page will list the most used shortcuts for GIMP. | Vanina Vidova | not started |
+|Shortcuts in GIMP | This page will list the most used shortcuts for GIMP. | Vanina Vidova | finished | [Shortcuts in GIMP](https://github.com/vvidova/documentation-on-GIMP/wiki/Shortcuts-in-GIMP) |
 
