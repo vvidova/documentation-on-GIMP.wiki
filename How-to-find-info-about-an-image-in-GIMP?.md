@@ -10,11 +10,15 @@ In order to follow the steps outlines below, you must first:
 
 ## Steps
 
-1.  Click on "Image"
+1.  Open GIMP
+
+2.  Open an image
+
+3.  Click on "Image"
 
 ![Image ](https://github.com/vvidova/documentation-on-GIMP/blob/main/Image.PNG)
 
-2.  Click on "Image Properties" 
+4.  Click on "Image Properties" 
 
 ![Image Properties](https://github.com/vvidova/documentation-on-GIMP/blob/main/GimpImageProperties.png)
 ## Result
@@ -23,7 +27,7 @@ As a result after following the steps you will be able to see information about 
 ## Example
 In this section example on performing the steps to achieve the expected result.
 1. Open GIMP
-2. Drag and drop an image in GIMP 
+2. Open an image
 3. Click on "Image" 
 4. Click on "Image Properties"
 
