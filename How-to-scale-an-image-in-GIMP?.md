@@ -17,7 +17,9 @@ In order to follow the steps outlines below, you must first:
 
 ![](https://github.com/vvidova/documentation-on-GIMP/blob/main/ScaleImage....png)
 
-4.  Write down the desired width or height in the Width and Height
+4.  Write down the desired width or height in the Width or Height section
+
+5. Click on "Scale" 
 
 
 ## Result
@@ -25,5 +27,3 @@ As a result after following the steps you will have added an emoji to the Discor
 
 ![](https://github.com/vvidova/documentation-on-GIMP/blob/main/ScaleImage.PNG)
 
-## Example
-In this section example on performing the steps to achieve the expected result.
