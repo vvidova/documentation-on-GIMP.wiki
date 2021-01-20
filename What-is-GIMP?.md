@@ -7,7 +7,7 @@ GIMP is available on operating systems like Microsoft Windows, Linux, macOS. It 
 
 ## Example
 With GIMP you can:
-* Find info about an image
-* Change the size of an image for the screen
+* Scale an image
 * Flip an image
-* Export a file
+* Find info about an image
+* Create a file with a transparent background
