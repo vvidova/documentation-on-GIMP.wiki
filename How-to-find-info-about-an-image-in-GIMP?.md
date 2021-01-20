@@ -11,6 +11,9 @@ In order to follow the steps outlines below, you must first:
 ## Steps
 
 1.  Click on "Image"
+
+![Image ](https://github.com/vvidova/documentation-on-GIMP/blob/main/Image.PNG)
+
 2.  Click on "Image Properties" 
 
 ## Result
